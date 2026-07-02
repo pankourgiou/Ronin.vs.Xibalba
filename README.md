@@ -1,0 +1,1 @@
+Smoky atmosphere in the Big Apple.. and the ultimate fight between a samurai and an Alien:) Download the .html and double-click it and you are ready to go! a fighting game with Player-vs-pc and pc-vs-pc options...enjoy!
